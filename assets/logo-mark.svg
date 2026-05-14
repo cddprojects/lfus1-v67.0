@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-labelledby="gnLogoTitle">
+  <title id="gnLogoTitle">Gather Node</title>
+  <defs>
+    <linearGradient id="gnGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14b8a6" />
+      <stop offset="1" stop-color="#0f766e" />
+    </linearGradient>
+  </defs>
+  <rect width="36" height="36" rx="10" fill="url(#gnGrad)" />
+  <circle cx="18" cy="11.5" r="4" fill="#ffffff" />
+  <circle cx="10.5" cy="24" r="4" fill="#ffffff" />
+  <circle cx="25.5" cy="24" r="4" fill="#ffffff" />
+  <path
+    d="M18 15.2 11.5 21.5M18 15.2 24.5 21.5M12.5 24h11"
+    fill="none"
+    stroke="#ffffff"
+    stroke-width="2.2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
